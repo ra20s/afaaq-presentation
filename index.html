@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071525">
+  <meta name="description" content="AFAAQ — Cooperative Training Recommendation System. Graduation project at King Saud University.">
+  <title>AFAAQ | Interactive Presentation</title>
+  <link rel="icon" href="assets/logo.png"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#overview" aria-label="AFAAQ home"><span class="logo-tile"><img src="assets/logo.png" alt=""></span><strong>AFAAQ <span class="brand-ar">| آفاق</span></strong></a><div class="header-tools"><span id="university">King Saud University</span><button id="language" aria-label="Switch language">العربية</button><button id="fullscreen" aria-label="Enter full screen" title="Full screen">⛶</button></div></header>
+  <main id="presentation">
+    <aside class="orbit" aria-label="Presentation sections">
+      <div class="orbit-rings" aria-hidden="true"><div class="rotor" id="rotor"></div><div class="inner-ring"></div></div>
+      <div class="orbit-brand"><span class="logo-tile"><img src="assets/logo.png" alt="AFAAQ logo"></span><b>AFAAQ</b><p id="tagline">Discover. Apply.<br>Move forward.</p></div>
+      <nav id="sections"></nav>
+    </aside>
+    <section class="content" id="content" aria-label="Slide content"></section>
+  </main>
+  <footer class="controls"><span class="counter"><strong id="current">01</strong> / 08</span><span class="hint" id="hint">← → Navigate</span><div class="progress" aria-hidden="true"><i id="progress"></i></div><span class="next-label" id="next-label"></span><button id="previous" aria-label="Previous slide">←</button><button id="next" aria-label="Next slide">→</button></footer>
+  <dialog id="lightbox"><button id="close-lightbox" aria-label="Close image">×</button><img id="lightbox-image" alt=""><p id="lightbox-caption"></p></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
